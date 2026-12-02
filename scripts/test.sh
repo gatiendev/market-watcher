@@ -13,7 +13,7 @@ docker run --rm \
   -v "$ROOT/backend":/app \
   -v mw-target:/app/target \
   -w /app \
-  rust:1-bookworm \
+  rust:1.99.1-bookworm \
   /usr/local/cargo/bin/cargo test --color=always
 
 echo
